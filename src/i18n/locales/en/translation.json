@@ -1,0 +1,100 @@
+{
+  "app": {
+    "title": "IATE - Inclusive Assistive Technology Ecosystem"
+  },
+  "auth": {
+    "email": "Email Address",
+    "password": "Password",
+    "forgotPassword": "Forgot password?",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "orText": "OR",
+    "noAccount": "Don't have an account?",
+    "loginTitle": "Sign In",
+    "loginSubtitle": "Welcome back! Please log in to access your account",
+    "registerTitle": "Create an Account",
+    "registerSubtitle": "Join the IATE platform to manage assistive technology devices",
+    "platformDescription": "Inclusive Assistive Technology Ecosystem",
+    "invalidCredentials": "Invalid email or password"
+  },
+  "validation": {
+    "required": "This field is required",
+    "invalidEmail": "Invalid email address",
+    "passwordLength": "Password must be at least 6 characters",
+    "passwordMatch": "Passwords do not match"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "login": "Login",
+    "logout": "Logout",
+    "profile": "Profile",
+    "settings": "Settings",
+    "users": "Users",
+    "devices": "Devices",
+    "patients": "Patients",
+    "exploreSolutions": "Solutions",
+    "community": "Community",
+    "resources": "Resources",
+    "innovation": "Innovation Lab",
+    "cpchair": "CP Chair",
+    "language": "Language",
+    "changeLanguage": "Change language",
+    "userMenu": "User menu"
+  },
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "institution": "Institution",
+    "users": "Users",
+    "usersList": "Users List",
+    "profile": "My Profile",
+    "devices": "Devices",
+    "devicesList": "Devices List",
+    "newProject": "New Device",
+    "patients": "Patients",
+    "patientsList": "Patients List",
+    "newPatient": "New Patient",
+    "settings": "Settings",
+    "loggedInAs": "Logged in as"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back, {{name}}!",
+    "user": "User",
+    "devices": "Devices",
+    "patients": "Patients",
+    "users": "Users",
+    "recentProjects": "Recent Devices",
+    "recentPatients": "Recent Patients",
+    "recentUsers": "Staff Members",
+    "viewAll": "View All",
+    "yearsOld": "years old"
+  },
+  "roles": {
+    "admin": "Administrator",
+    "institution": "Institution",
+    "staff": "Staff",
+    "user": "User"
+  },
+  "footer": {
+    "copyright": "IATE. All rights reserved.",
+    "navigation": "Navigation",
+    "home": "Home",
+    "solutions": "Solutions",
+    "community": "Community",
+    "cpchair": "CP Chair",
+    "support": "Support",
+    "contact": "Contact Us",
+    "faq": "FAQ",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "connect": "Connect with Us"
+  },
+  "error": {
+    "pageNotFound": "Page Not Found",
+    "pageNotFoundDesc": "The page you are looking for doesn't exist or has been moved."
+  },
+  "common": {
+    "goHome": "Go Home",
+    "goBack": "Go Back"
+  }
+}

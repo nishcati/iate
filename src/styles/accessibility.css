@@ -1,0 +1,349 @@
+
+/* Root CSS Custom Properties */
+:root {
+  --accessibility-font-scale: 1;
+  --accessibility-line-height: 1.5;
+  --accessibility-letter-spacing: 0;
+}
+
+/* Base font scaling */
+body {
+  font-size: calc(1rem * var(--accessibility-font-scale)) !important;
+  line-height: var(--accessibility-line-height) !important;
+  letter-spacing: var(--accessibility-letter-spacing) !important;
+}
+
+/* Font Family Adjustments */
+.accessibility-font-dyslexia-friendly,
+.accessibility-font-dyslexia-friendly * {
+  font-family: 'OpenDyslexic', 'Comic Sans MS', cursive, sans-serif !important;
+}
+
+.accessibility-font-high-readability,
+.accessibility-font-high-readability * {
+  font-family: 'Atkinson Hyperlegible', 'Arial', sans-serif !important;
+}
+
+/* Contrast Adjustments */
+.accessibility-contrast-high {
+  filter: contrast(150%) !important;
+}
+
+.accessibility-contrast-inverted {
+  filter: invert(1) hue-rotate(180deg) !important;
+}
+
+.accessibility-contrast-monochrome {
+  filter: grayscale(100%) contrast(120%) !important;
+}
+
+/* Larger Click Targets */
+.accessibility-larger-targets button,
+.accessibility-larger-targets a,
+.accessibility-larger-targets input,
+.accessibility-larger-targets [role="button"],
+.accessibility-larger-targets .MuiButton-root,
+.accessibility-larger-targets .MuiIconButton-root,
+.accessibility-larger-targets .MuiFab-root {
+  min-height: 44px !important;
+  min-width: 44px !important;
+  padding: 12px 16px !important;
+}
+
+.accessibility-larger-targets .MuiListItem-root {
+  min-height: 48px !important;
+}
+
+/* Link Highlighting */
+.accessibility-highlight-links a,
+.accessibility-highlight-links .MuiLink-root {
+  background-color: yellow !important;
+  color: black !important;
+  text-decoration: underline !important;
+  border: 2px solid #000 !important;
+  padding: 2px 4px !important;
+  border-radius: 3px !important;
+}
+
+/* Heading Highlighting */
+.accessibility-highlight-headings h1,
+.accessibility-highlight-headings h2,
+.accessibility-highlight-headings h3,
+.accessibility-highlight-headings h4,
+.accessibility-highlight-headings h5,
+.accessibility-highlight-headings h6,
+.accessibility-highlight-headings .MuiTypography-h1,
+.accessibility-highlight-headings .MuiTypography-h2,
+.accessibility-highlight-headings .MuiTypography-h3,
+.accessibility-highlight-headings .MuiTypography-h4,
+.accessibility-highlight-headings .MuiTypography-h5,
+.accessibility-highlight-headings .MuiTypography-h6 {
+  background-color: #e3f2fd !important;
+  padding: 8px !important;
+  border-left: 4px solid #2196f3 !important;
+  margin: 8px 0 !important;
+  border-radius: 4px !important;
+}
+
+/* Hide Images */
+.accessibility-hide-images img,
+.accessibility-hide-images svg,
+.accessibility-hide-images [role="img"],
+.accessibility-hide-images .MuiAvatar-img {
+  display: none !important;
+}
+
+.accessibility-hide-images img::after {
+  content: attr(alt);
+  display: block;
+  background: #f5f5f5;
+  padding: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+/* Simplified Interface */
+.accessibility-simplify-interface {
+  background: white !important;
+  color: black !important;
+}
+
+.accessibility-simplify-interface *,
+.accessibility-simplify-interface .MuiPaper-root,
+.accessibility-simplify-interface .MuiCard-root,
+.accessibility-simplify-interface .MuiAppBar-root {
+  background: white !important;
+  color: black !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+}
+
+.accessibility-simplify-interface button,
+.accessibility-simplify-interface a,
+.accessibility-simplify-interface .MuiButton-root,
+.accessibility-simplify-interface .MuiFab-root {
+  border: 2px solid black !important;
+  background: white !important;
+  color: black !important;
+  box-shadow: none !important;
+}
+
+/* Reduced Motion */
+.accessibility-reduce-motion,
+.accessibility-reduce-motion *,
+.accessibility-reduce-motion .MuiButton-root,
+.accessibility-reduce-motion .MuiCard-root,
+.accessibility-reduce-motion .MuiFab-root {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* Pause Animations */
+.accessibility-pause-animations *,
+.accessibility-pause-animations *::before,
+.accessibility-pause-animations *::after {
+  animation-play-state: paused !important;
+}
+
+/* Reading Guide */
+.accessibility-reading-guide {
+  position: relative;
+}
+
+.accessibility-reading-guide::before {
+  content: '';
+  position: fixed;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #ff4444;
+  z-index: 9999;
+  pointer-events: none;
+  transform: translateY(-50%);
+}
+
+/* Reading Mask */
+.accessibility-reading-mask {
+  position: relative;
+}
+
+.accessibility-reading-mask::after {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.8) 0%,
+    rgba(0,0,0,0.8) 45%,
+    transparent 48%,
+    transparent 52%,
+    rgba(0,0,0,0.8) 55%,
+    rgba(0,0,0,0.8) 100%
+  );
+  pointer-events: none;
+  z-index: 9998;
+}
+
+/* Alt Text Overlay */
+.accessibility-alt-text-overlay img[alt]::after {
+  content: attr(alt);
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0,0,0,0.8);
+  color: white;
+  padding: 4px 8px;
+  font-size: 12px;
+  line-height: 1.2;
+  border-radius: 0 0 4px 4px;
+}
+
+.accessibility-alt-text-overlay img[alt] {
+  position: relative;
+}
+
+/* Enhanced Focus Indicators */
+*:focus,
+*:focus-visible,
+.accessibility-enhanced-focus *:focus,
+.accessibility-enhanced-focus *:focus-visible {
+  outline: 3px solid #005fcc !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 3px rgba(0, 95, 204, 0.2) !important;
+}
+
+/* Skip Links Enhancement */
+.skip-link {
+  position: absolute !important;
+  left: -9999px !important;
+  z-index: 999999;
+  padding: 8px 16px;
+  background: #000;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 0 0 4px 4px;
+  font-weight: bold;
+}
+
+.skip-link:focus {
+  left: 50% !important;
+  transform: translateX(-50%);
+  top: 0 !important;
+}
+
+/* Text Selection Enhancement */
+::selection {
+  background: #005fcc !important;
+  color: white !important;
+}
+
+::-moz-selection {
+  background: #005fcc !important;
+  color: white !important;
+}
+
+/* Print Styles for Accessibility */
+@media print {
+  .accessibility-hide-images img {
+    display: none !important;
+  }
+  
+  .accessibility-alt-text-overlay img[alt]::after {
+    position: static !important;
+    display: block !important;
+    background: none !important;
+    color: black !important;
+    border: 1px solid black !important;
+    margin-top: 4px !important;
+  }
+  
+  .accessibility-panel,
+  .MuiFab-root,
+  [role="dialog"] {
+    display: none !important;
+  }
+}
+
+/* High Contrast Mode Detection */
+@media (prefers-contrast: high) {
+  body {
+    filter: contrast(150%);
+  }
+}
+
+/* Reduced Motion Detection */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Dark Mode Preference */
+@media (prefers-color-scheme: dark) {
+  .accessibility-contrast-high {
+    filter: contrast(150%) brightness(1.2);
+  }
+}
+
+/* Mobile Accessibility Enhancements */
+@media (max-width: 768px) {
+  .accessibility-larger-targets button,
+  .accessibility-larger-targets a,
+  .accessibility-larger-targets input,
+  .accessibility-larger-targets .MuiButton-root,
+  .accessibility-larger-targets .MuiIconButton-root {
+    min-height: 48px !important;
+    min-width: 48px !important;
+  }
+  
+  /* Increase tap target spacing on mobile */
+  .accessibility-larger-targets .MuiButton-root {
+    margin: 4px !important;
+  }
+}
+
+/* Material-UI specific accessibility enhancements */
+.accessibility-larger-targets .MuiTab-root {
+  min-height: 48px !important;
+}
+
+.accessibility-larger-targets .MuiChip-root {
+  min-height: 44px !important;
+}
+
+.accessibility-larger-targets .MuiMenuItem-root {
+  min-height: 48px !important;
+}
+
+/* Ensure text remains selectable with simplified interface */
+.accessibility-simplify-interface * {
+  user-select: text !important;
+}
+
+/* Improve Material-UI component accessibility */
+.MuiButton-root:focus-visible,
+.MuiIconButton-root:focus-visible,
+.MuiFab-root:focus-visible {
+  outline: 3px solid #005fcc !important;
+  outline-offset: 2px !important;
+}
+
+/* IATE specific accessibility improvements */
+.accessibility-highlight-headings .MuiCardHeader-title,
+.accessibility-highlight-headings .MuiDialogTitle-root {
+  background-color: #e3f2fd !important;
+  padding: 8px !important;
+  border-left: 4px solid #2196f3 !important;
+  border-radius: 4px !important;
+}

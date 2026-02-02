@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/static/css/main.e6b0030f.css",
+    "main.js": "/static/js/main.d34627b8.js",
+    "static/js/239.8842cf4e.chunk.js": "/static/js/239.8842cf4e.chunk.js",
+    "static/js/977.8c35837e.chunk.js": "/static/js/977.8c35837e.chunk.js",
+    "static/js/455.7da6f0cd.chunk.js": "/static/js/455.7da6f0cd.chunk.js",
+    "static/js/453.d456ce70.chunk.js": "/static/js/453.d456ce70.chunk.js",
+    "static/media/ISOMETRIC.jpg": "/static/media/ISOMETRIC.44bcb5abe532142ea6d6.jpg",
+    "static/media/jan.jpeg": "/static/media/jan.ed5f82494b2666911deb.jpeg",
+    "static/media/logo_nish.png": "/static/media/logo_nish.a790f77bd533515dbbe4.png",
+    "index.html": "/index.html",
+    "main.e6b0030f.css.map": "/static/css/main.e6b0030f.css.map",
+    "main.d34627b8.js.map": "/static/js/main.d34627b8.js.map",
+    "239.8842cf4e.chunk.js.map": "/static/js/239.8842cf4e.chunk.js.map",
+    "977.8c35837e.chunk.js.map": "/static/js/977.8c35837e.chunk.js.map",
+    "455.7da6f0cd.chunk.js.map": "/static/js/455.7da6f0cd.chunk.js.map",
+    "453.d456ce70.chunk.js.map": "/static/js/453.d456ce70.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6b0030f.css",
+    "static/js/main.d34627b8.js"
+  ]
+}

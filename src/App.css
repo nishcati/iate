@@ -1,0 +1,364 @@
+@import './styles/accessibility.css';
+
+/* CSS Variables for Light and Dark Mode */
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8f9fa;
+  --bg-tertiary: #f7fafc;
+  --text-primary: #2d3748;
+  --text-secondary: #718096;
+  --text-disabled: #a0aec0;
+  --border-color: rgba(0, 0, 0, 0.12);
+  --card-bg: #ffffff;
+  --hover-bg: rgba(0, 0, 0, 0.04);
+  --primary-color: #6B46C1;
+  --primary-light: #8B5CF6;
+  --primary-dark: #553C9A;
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+/* Dark Mode Variables */
+body.dark-mode {
+  --bg-primary: #1a202c;
+  --bg-secondary: #2d3748;
+  --bg-tertiary: #374151;
+  --text-primary: #f7fafc;
+  --text-secondary: #cbd5e0;
+  --text-disabled: #9ca3af;
+  --border-color: rgba(255, 255, 255, 0.12);
+  --card-bg: #2d3748;
+  --hover-bg: rgba(255, 255, 255, 0.08);
+  --primary-color: #8B5CF6;
+  --primary-light: #A78BFA;
+  --primary-dark: #7C3AED;
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+}
+
+/* CRITICAL: Reset dark mode variables for flashcard section */
+[data-flashcard-section="true"] {
+  --bg-primary: #ffffff !important;
+  --bg-secondary: #f8f9fa !important;
+  --bg-tertiary: #f7fafc !important;
+  --text-primary: #2d3748 !important;
+  --text-secondary: #718096 !important;
+  --text-disabled: #a0aec0 !important;
+  --border-color: rgba(0, 0, 0, 0.12) !important;
+  --card-bg: #ffffff !important;
+  --hover-bg: rgba(0, 0, 0, 0.04) !important;
+  --primary-color: #6B46C1 !important;
+  --primary-light: #8B5CF6 !important;
+  --primary-dark: #553C9A !important;
+  color-scheme: light !important;
+}
+
+/* Apply dark mode styles to body and common elements */
+body {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Root container styling */
+#root {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+/* Main content areas */
+main, .main-content {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+/* MUI Card overrides for dark mode - EXCLUDE flashcard section */
+.MuiCard-root:not([data-flashcard-section="true"] *) {
+  background-color: var(--card-bg) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+.MuiPaper-root:not([data-flashcard-section="true"] *) {
+  background-color: var(--card-bg) !important;
+  color: var(--text-primary) !important;
+}
+
+.MuiCardContent-root:not([data-flashcard-section="true"] *) {
+  color: var(--text-primary) !important;
+}
+
+.MuiBox-root {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Exclude flashcard section from global dark mode styles */
+[data-flashcard-section="true"],
+[data-flashcard-section="true"] *,
+[data-flashcard-section="true"] .MuiTypography-root,
+[data-flashcard-section="true"] .MuiSvgIcon-root,
+[data-flashcard-section="true"] .MuiIconButton-root,
+[data-flashcard-section="true"] .MuiInputBase-input,
+[data-flashcard-section="true"] .MuiInputLabel-root,
+[data-flashcard-section="true"] .MuiFormControlLabel-label,
+[data-flashcard-section="true"] .MuiPaper-root,
+[data-flashcard-section="true"] .MuiCard-root,
+[data-flashcard-section="true"] .MuiCardContent-root,
+[data-flashcard-section="true"] .MuiFormLabel-root,
+[data-flashcard-section="true"] .MuiOutlinedInput-root,
+[data-flashcard-section="true"] .MuiCheckbox-root,
+[data-flashcard-section="true"] .MuiButton-root {
+  /* Don't let global dark mode override inline colors */
+}
+
+/* MUI Typography overrides for dark mode - EXCLUDE flashcard section */
+body:not(:has([data-flashcard-section="true"])) .MuiTypography-root {
+  color: var(--text-primary) !important;
+}
+
+body.dark-mode .MuiTypography-colorTextSecondary:not([data-flashcard-section="true"] *) {
+  color: var(--text-secondary) !important;
+}
+
+/* Override for specific MUI Typography variants - EXCLUDE flashcard section */
+body.dark-mode .MuiTypography-body1:not([data-flashcard-section="true"] *),
+body.dark-mode .MuiTypography-body2:not([data-flashcard-section="true"] *),
+body.dark-mode .MuiTypography-h1:not([data-flashcard-section="true"] *),
+body.dark-mode .MuiTypography-h2:not([data-flashcard-section="true"] *),
+body.dark-mode .MuiTypography-h3:not([data-flashcard-section="true"] *),
+body.dark-mode .MuiTypography-h4:not([data-flashcard-section="true"] *),
+body.dark-mode .MuiTypography-h5:not([data-flashcard-section="true"] *),
+body.dark-mode .MuiTypography-h6:not([data-flashcard-section="true"] *) {
+  color: var(--text-primary) !important;
+}
+
+body.dark-mode .MuiTypography-caption:not([data-flashcard-section="true"] *) {
+  color: var(--text-secondary) !important;
+}
+
+/* MUI Table overrides for dark mode */
+body.dark-mode .MuiTableCell-root {
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+body.dark-mode .MuiTableHead-root .MuiTableCell-root {
+  background-color: var(--bg-tertiary) !important;
+  color: var(--text-primary) !important;
+}
+
+/* MUI Chip overrides for dark mode */
+body.dark-mode .MuiChip-root {
+  background-color: var(--bg-tertiary) !important;
+  color: var(--text-primary) !important;
+}
+
+/* MUI TextField overrides for dark mode - EXCLUDE flashcard section */
+body.dark-mode .MuiOutlinedInput-root:not([data-flashcard-section="true"] *) {
+  color: var(--text-primary) !important;
+}
+
+body.dark-mode .MuiOutlinedInput-notchedOutline:not([data-flashcard-section="true"] *) {
+  border-color: var(--border-color) !important;
+}
+
+body.dark-mode .MuiInputLabel-root:not([data-flashcard-section="true"] *) {
+  color: var(--text-secondary) !important;
+}
+
+body.dark-mode .MuiInputBase-input:not([data-flashcard-section="true"] *) {
+  color: var(--text-primary) !important;
+}
+
+/* Input Adornment Icons - EXCLUDE flashcard section */
+body.dark-mode .MuiInputAdornment-root:not([data-flashcard-section="true"] *) {
+  color: var(--text-secondary) !important;
+}
+
+body.dark-mode .MuiInputAdornment-root:not([data-flashcard-section="true"] *) .MuiSvgIcon-root {
+  color: var(--text-secondary) !important;
+}
+
+body.dark-mode .MuiInputAdornment-root:not([data-flashcard-section="true"] *) .MuiIconButton-root {
+  color: var(--text-secondary) !important;
+}
+
+/* MUI Select overrides for dark mode */
+body.dark-mode .MuiSelect-select {
+  color: var(--text-primary) !important;
+}
+
+body.dark-mode .MuiMenuItem-root {
+  color: var(--text-primary) !important;
+}
+
+body.dark-mode .MuiList-root {
+  background-color: var(--card-bg) !important;
+}
+
+/* MUI Dialog overrides for dark mode */
+body.dark-mode .MuiDialog-paper {
+  background-color: var(--card-bg) !important;
+  color: var(--text-primary) !important;
+}
+
+/* MUI Divider overrides for dark mode */
+body.dark-mode .MuiDivider-root {
+  border-color: var(--border-color) !important;
+}
+
+/* Form elements */
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* MUI Button overrides - EXCLUDE flashcard section */
+body.dark-mode .MuiButton-outlined:not([data-flashcard-section="true"] *) {
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+body.dark-mode .MuiButton-text:not([data-flashcard-section="true"] *) {
+  color: var(--text-primary) !important;
+}
+
+/* MUI Icon Button */
+body:not(:has([data-flashcard-section="true"])) .MuiIconButton-root {
+  color: var(--text-primary) !important;
+}
+
+/* MUI SVG Icons - general */
+body:not(:has([data-flashcard-section="true"])) .MuiSvgIcon-root {
+  color: var(--text-primary) !important;
+}
+
+/* MUI Menu/Popper overrides */
+body.dark-mode .MuiPopover-paper {
+  background-color: var(--card-bg) !important;
+}
+
+body.dark-mode .MuiMenu-paper {
+  background-color: var(--card-bg) !important;
+}
+
+/* MUI Autocomplete overrides */
+body.dark-mode .MuiAutocomplete-paper {
+  background-color: var(--card-bg) !important;
+}
+
+body.dark-mode .MuiAutocomplete-option {
+  color: var(--text-primary) !important;
+}
+
+/* MUI Checkbox & Radio overrides - EXCLUDE flashcard section */
+body.dark-mode .MuiCheckbox-root:not([data-flashcard-section="true"] *) {
+  color: var(--text-secondary) !important;
+}
+
+body.dark-mode .MuiRadio-root:not([data-flashcard-section="true"] *) {
+  color: var(--text-secondary) !important;
+}
+
+/* MUI FormControl & FormLabel - EXCLUDE flashcard section */
+body.dark-mode .MuiFormLabel-root:not([data-flashcard-section="true"] *) {
+  color: var(--text-secondary) !important;
+}
+
+body.dark-mode .MuiFormHelperText-root:not([data-flashcard-section="true"] *) {
+  color: var(--text-secondary) !important;
+}
+
+body.dark-mode .MuiFormControlLabel-root:not([data-flashcard-section="true"] *) {
+  color: var(--text-primary) !important;
+}
+
+body.dark-mode .MuiFormControlLabel-label:not([data-flashcard-section="true"] *) {
+  color: var(--text-primary) !important;
+}
+
+/* Links */
+body.dark-mode a {
+  color: var(--primary-light) !important;
+}
+
+/* Tables - additional overrides */
+body.dark-mode .MuiTableBody-root .MuiTableRow-root:hover {
+  background-color: var(--hover-bg) !important;
+}
+
+/* Tabs */
+body.dark-mode .MuiTab-root {
+  color: var(--text-secondary) !important;
+}
+
+body.dark-mode .MuiTab-root.Mui-selected {
+  color: var(--primary-light) !important;
+}
+
+body.dark-mode .MuiTabs-indicator {
+  background-color: var(--primary-light) !important;
+}
+
+/* Alert/Snackbar */
+body.dark-mode .MuiAlert-root {
+  background-color: var(--bg-tertiary) !important;
+  color: var(--text-primary) !important;
+}
+
+/* Breadcrumbs */
+body.dark-mode .MuiBreadcrumbs-separator,
+body.dark-mode .MuiBreadcrumbs-li {
+  color: var(--text-secondary) !important;
+}
+
+/* Avatar text */
+body.dark-mode .MuiAvatar-root {
+  color: var(--text-primary) !important;
+}
+
+/* Your existing CSS */
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
