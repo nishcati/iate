@@ -1,0 +1,962 @@
+2025-04-29 14:03:57 error: Error: Invalid credentials
+    at /Users/aryams/Desktop/iate/server/src/controllers/auth.controller.js:63:17
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) 
+2025-04-29 14:55:25 error: CastError: Cast to ObjectId failed for value "new" (type string) at path "_id" for model "Patient"
+    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)
+    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)
+    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)
+    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)
+    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)
+    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:92:19 
+2025-04-29 14:55:25 error: CastError: Cast to ObjectId failed for value "new" (type string) at path "_id" for model "Patient"
+    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)
+    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)
+    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)
+    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)
+    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)
+    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:92:19 
+2025-04-29 15:47:01 error: CastError: Cast to ObjectId failed for value "new" (type string) at path "_id" for model "Patient"
+    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)
+    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)
+    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)
+    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)
+    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)
+    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:92:19 
+2025-04-29 15:47:01 error: CastError: Cast to ObjectId failed for value "new" (type string) at path "_id" for model "Patient"
+    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)
+    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)
+    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)
+    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)
+    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)
+    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:92:19 
+2025-04-29 15:53:45 error: CastError: Cast to ObjectId failed for value "new" (type string) at path "_id" for model "Patient"
+    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)
+    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)
+    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)
+    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)
+    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)
+    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:92:19 
+2025-04-29 15:53:45 error: CastError: Cast to ObjectId failed for value "new" (type string) at path "_id" for model "Patient"
+    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)
+    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)
+    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)
+    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)
+    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)
+    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:92:19 
+2025-04-30 09:15:03 error: CastError: Cast to ObjectId failed for value "3" (type string) at path "_id" for model "Patient"
+    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)
+    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)
+    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)
+    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)
+    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)
+    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:92:19 
+2025-04-30 09:15:03 error: CastError: Cast to ObjectId failed for value "3" (type string) at path "_id" for model "Patient"
+    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)
+    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)
+    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)
+    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)
+    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)
+    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:92:19 
+2025-04-30 09:22:35 error: CastError: Cast to ObjectId failed for value "new" (type string) at path "_id" for model "Patient"
+    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)
+    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)
+    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)
+    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)
+    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)
+    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:92:19 
+2025-04-30 09:22:35 error: CastError: Cast to ObjectId failed for value "new" (type string) at path "_id" for model "Patient"
+    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)
+    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)
+    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)
+    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)
+    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)
+    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:92:19 
+2025-04-30 09:22:39 error: CastError: Cast to ObjectId failed for value "new" (type string) at path "_id" for model "Patient"
+    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)
+    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)
+    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)
+    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)
+    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)
+    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:92:19 
+2025-04-30 09:22:39 error: CastError: Cast to ObjectId failed for value "new" (type string) at path "_id" for model "Patient"
+    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)
+    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)
+    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)
+    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)
+    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)
+    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:92:19 
+2025-04-30 16:27:19 error: CastError: Cast to ObjectId failed for value "3" (type string) at path "_id" for model "Patient"
+    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)
+    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)
+    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)
+    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)
+    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)
+    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:92:19 
+2025-04-30 16:27:19 error: CastError: Cast to ObjectId failed for value "3" (type string) at path "_id" for model "Patient"
+    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)
+    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)
+    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)
+    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)
+    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)
+    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:92:19 
+2025-05-19 12:29:19:2919 [31merror[39m: [31mError connecting to MongoDB: bad auth : authentication failed[39m
+2025-05-19 12:32:46:3246 [31merror[39m: [31mError connecting to MongoDB: bad auth : authentication failed[39m
+2025-05-19 12:41:06:416 [31merror[39m: [31mError connecting to MongoDB: bad auth : authentication failed[39m
+2025-05-19 12:45:11:4511 [31merror[39m: [31mError connecting to MongoDB: bad auth : authentication failed[39m
+2025-05-19 12:46:27:4627 [31merror[39m: [31mError connecting to MongoDB: bad auth : authentication failed[39m
+2025-05-19 12:54:59:5459 [31merror[39m: [31mError connecting to MongoDB: bad auth : authentication failed[39m
+2025-05-19 12:55:32:5532 [31merror[39m: [31mError connecting to MongoDB: bad auth : authentication failed[39m
+2025-05-19 12:58:16:5816 [31merror[39m: [31mError connecting to MongoDB: bad auth : authentication failed[39m
+2025-05-19 16:42:00:420 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "profile" (type string) at path "_id" for model "Institution"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:23:23[39m
+2025-05-19 16:42:00:420 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "profile" (type string) at path "_id" for model "Institution"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:23:23[39m
+2025-05-19 17:14:32:1432 [31merror[39m: [31mError: No institution found for this user[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:138:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-19 17:14:32:1432 [31merror[39m: [31mError: No institution found for this user[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:138:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-19 20:32:23:3223 [31merror[39m: [31mError: No institution found for this user[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:138:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-19 20:32:23:3223 [31merror[39m: [31mError: No institution found for this user[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:138:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-19 20:38:18:3818 [31merror[39m: [31mError: No institution found for this user[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:138:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-19 20:38:18:3818 [31merror[39m: [31mError: No institution found for this user[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:138:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-19 20:38:50:3850 [31merror[39m: [31mError: No institution found for this user[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:138:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-19 20:38:50:3850 [31merror[39m: [31mError: No institution found for this user[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:138:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-19 20:54:02:542 [31merror[39m: [31mError: No institution found for this user[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:138:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-19 20:54:02:542 [31merror[39m: [31mError: No institution found for this user[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:138:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-19 22:23:38:2338 [31merror[39m: [31mValidationError: Institution validation failed: address: Cast to string failed for value "{[39m
+[31m  street: 'Kazhakoottam,',[39m
+[31m  city: 'Thiruvananthapuram',[39m
+[31m  state: 'Kerala',[39m
+[31m  postalCode: '695581',[39m
+[31m  country: 'India'[39m
+[31m}" (type Object) at path "address", website: Please use a valid URL with HTTP or HTTPS[39m
+[31m    at Document.invalidate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3219:32)[39m
+[31m    at model.$set (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:1464:12)[39m
+[31m    at model.$set (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:1119:16)[39m
+[31m    at model.Document (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:165:12)[39m
+[31m    at model.Model (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:123:12)[39m
+[31m    at new model (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4758:15)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:2922:18[39m
+[31m    at Array.map (<anonymous>)[39m
+[31m    at Function.create (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:2911:30)[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:41:41[39m
+2025-05-20 04:37:05:375 [31merror[39m: [31mValidationError: Institution validation failed: address: Cast to string failed for value "{[39m
+[31m  street: 'Federal Gardens, Chekkalamukku,',[39m
+[31m  city: 'Sreekaryam, Thiruvananthapuram',[39m
+[31m  state: 'Kerala',[39m
+[31m  postalCode: '695017',[39m
+[31m  country: 'India'[39m
+[31m}" (type Object) at path "address", website: Please use a valid URL with HTTP or HTTPS[39m
+[31m    at Document.invalidate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3219:32)[39m
+[31m    at model.$set (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:1464:12)[39m
+[31m    at model.$set (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:1119:16)[39m
+[31m    at model.Document (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:165:12)[39m
+[31m    at model.Model (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:123:12)[39m
+[31m    at new model (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4758:15)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:2922:18[39m
+[31m    at Array.map (<anonymous>)[39m
+[31m    at Function.create (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:2911:30)[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:41:41[39m
+2025-05-20 04:37:44:3744 [31merror[39m: [31mValidationError: Institution validation failed: address: Cast to string failed for value "{[39m
+[31m  street: 'Federal Gardens, Chekkalamukku,',[39m
+[31m  city: 'Thiruvananthapuram',[39m
+[31m  state: 'Kerala',[39m
+[31m  postalCode: '695017',[39m
+[31m  country: 'India'[39m
+[31m}" (type Object) at path "address", website: Please use a valid URL with HTTP or HTTPS[39m
+[31m    at Document.invalidate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3219:32)[39m
+[31m    at model.$set (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:1464:12)[39m
+[31m    at model.$set (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:1119:16)[39m
+[31m    at model.Document (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:165:12)[39m
+[31m    at model.Model (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:123:12)[39m
+[31m    at new model (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4758:15)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:2922:18[39m
+[31m    at Array.map (<anonymous>)[39m
+[31m    at Function.create (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:2911:30)[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:41:41[39m
+2025-05-20 04:38:21:3821 [31merror[39m: [31mValidationError: Institution validation failed: address: Cast to string failed for value "{[39m
+[31m  street: 'Federal Gardens',[39m
+[31m  city: 'Thiruvananthapuram',[39m
+[31m  state: 'Kerala',[39m
+[31m  postalCode: '695017',[39m
+[31m  country: 'India'[39m
+[31m}" (type Object) at path "address", website: Please use a valid URL with HTTP or HTTPS[39m
+[31m    at Document.invalidate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3219:32)[39m
+[31m    at model.$set (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:1464:12)[39m
+[31m    at model.$set (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:1119:16)[39m
+[31m    at model.Document (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:165:12)[39m
+[31m    at model.Model (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:123:12)[39m
+[31m    at new model (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4758:15)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:2922:18[39m
+[31m    at Array.map (<anonymous>)[39m
+[31m    at Function.create (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:2911:30)[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:41:41[39m
+2025-05-20 04:46:30:4630 [31merror[39m: [31mValidationError: Institution validation failed: website: Please use a valid URL with HTTP or HTTPS[39m
+[31m    at Document.invalidate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3219:32)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3012:17[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1368:9[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)[39m
+2025-05-20 05:52:42:5242 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:43:19[39m
+2025-05-20 05:52:42:5242 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:43:19[39m
+2025-05-20 05:52:51:5251 [31merror[39m: [31mError: No institution found for this user[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:138:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 05:52:51:5251 [31merror[39m: [31mError: No institution found for this user[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:138:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 05:56:21:5621 [31merror[39m: [31mError: Institution not found with id of undefined[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:89:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 05:56:23:5623 [31merror[39m: [31mError: Institution not found with id of undefined[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:89:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 05:56:24:5624 [31merror[39m: [31mError: Institution not found with id of undefined[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:89:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 06:15:01:151 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:43:19[39m
+2025-05-20 06:15:01:151 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:43:19[39m
+2025-05-20 06:37:47:3747 [31merror[39m: [31mError: No institution found for this user[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:138:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 06:37:47:3747 [31merror[39m: [31mError: No institution found for this user[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:138:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 06:37:54:3754 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:43:19[39m
+2025-05-20 06:37:54:3754 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:43:19[39m
+2025-05-20 06:38:01:381 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:43:19[39m
+2025-05-20 06:38:01:381 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:43:19[39m
+2025-05-20 06:38:04:384 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:43:19[39m
+2025-05-20 06:38:04:384 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:43:19[39m
+2025-05-20 06:38:51:3851 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:43:19[39m
+2025-05-20 06:38:51:3851 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:43:19[39m
+2025-05-20 06:59:47:5947 [31merror[39m: [31mError: Institution not found with id of undefined[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:89:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 06:59:53:5953 [31merror[39m: [31mError: Institution not found with id of undefined[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:89:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 06:59:56:5956 [31merror[39m: [31mError: Institution not found with id of undefined[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:89:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 06:59:57:5957 [31merror[39m: [31mError: Institution not found with id of undefined[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:89:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 07:19:16:1916 [31merror[39m: [31mError: Institution not found with id of undefined[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:89:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 07:24:33:2433 [31merror[39m: [31mError: Institution not found with id of undefined[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:89:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 07:26:35:2635 [31merror[39m: [31mError: Institution not found with id of undefined[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:89:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 07:30:38:3038 [31merror[39m: [31mError: Institution not found with id of undefined[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:89:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 07:30:39:3039 [31merror[39m: [31mError: Institution not found with id of undefined[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:89:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 07:30:52:3052 [31merror[39m: [31mError: Institution not found with id of undefined[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:89:7[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 07:40:28:4028 [31merror[39m: [31mStrictPopulateError: Cannot populate path `leadStaff` because it is not in your schema. Set the `strictPopulate` option to false to override.[39m
+[31m    at getModelsMapForPopulate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/helpers/populate/getModelsMapForPopulate.js:50:12)[39m
+[31m    at populate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4394:21)[39m
+[31m    at _populate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4354:5)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4326:5[39m
+[31m    at new Promise (<anonymous>)[39m
+[31m    at Function.populate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4325:10)[39m
+[31m    at model.Query._find (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2320:20)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:11)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:65:20[39m
+2025-05-20 07:40:35:4035 [31merror[39m: [31mStrictPopulateError: Cannot populate path `leadStaff` because it is not in your schema. Set the `strictPopulate` option to false to override.[39m
+[31m    at getModelsMapForPopulate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/helpers/populate/getModelsMapForPopulate.js:50:12)[39m
+[31m    at populate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4394:21)[39m
+[31m    at _populate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4354:5)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4326:5[39m
+[31m    at new Promise (<anonymous>)[39m
+[31m    at Function.populate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4325:10)[39m
+[31m    at model.Query._find (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2320:20)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:11)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:65:20[39m
+2025-05-20 07:40:35:4035 [31merror[39m: [31mStrictPopulateError: Cannot populate path `leadStaff` because it is not in your schema. Set the `strictPopulate` option to false to override.[39m
+[31m    at getModelsMapForPopulate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/helpers/populate/getModelsMapForPopulate.js:50:12)[39m
+[31m    at populate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4394:21)[39m
+[31m    at _populate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4354:5)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4326:5[39m
+[31m    at new Promise (<anonymous>)[39m
+[31m    at Function.populate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4325:10)[39m
+[31m    at model.Query._find (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2320:20)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:11)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:65:20[39m
+2025-05-20 07:43:09:439 [31merror[39m: [31mStrictPopulateError: Cannot populate path `leadStaff` because it is not in your schema. Set the `strictPopulate` option to false to override.[39m
+[31m    at getModelsMapForPopulate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/helpers/populate/getModelsMapForPopulate.js:50:12)[39m
+[31m    at populate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4394:21)[39m
+[31m    at _populate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4354:5)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4326:5[39m
+[31m    at new Promise (<anonymous>)[39m
+[31m    at Function.populate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4325:10)[39m
+[31m    at model.Query._find (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2320:20)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:11)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:65:20[39m
+2025-05-20 07:43:09:439 [31merror[39m: [31mStrictPopulateError: Cannot populate path `leadStaff` because it is not in your schema. Set the `strictPopulate` option to false to override.[39m
+[31m    at getModelsMapForPopulate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/helpers/populate/getModelsMapForPopulate.js:50:12)[39m
+[31m    at populate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4394:21)[39m
+[31m    at _populate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4354:5)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4326:5[39m
+[31m    at new Promise (<anonymous>)[39m
+[31m    at Function.populate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4325:10)[39m
+[31m    at model.Query._find (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2320:20)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:11)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:65:20[39m
+2025-05-20 07:45:12:4512 [31merror[39m: [31mStrictPopulateError: Cannot populate path `leadStaff` because it is not in your schema. Set the `strictPopulate` option to false to override.[39m
+[31m    at getModelsMapForPopulate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/helpers/populate/getModelsMapForPopulate.js:50:12)[39m
+[31m    at populate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4394:21)[39m
+[31m    at _populate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4354:5)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4326:5[39m
+[31m    at new Promise (<anonymous>)[39m
+[31m    at Function.populate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4325:10)[39m
+[31m    at model.Query._find (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2320:20)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:11)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:65:20[39m
+2025-05-20 07:45:13:4513 [31merror[39m: [31mStrictPopulateError: Cannot populate path `leadStaff` because it is not in your schema. Set the `strictPopulate` option to false to override.[39m
+[31m    at getModelsMapForPopulate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/helpers/populate/getModelsMapForPopulate.js:50:12)[39m
+[31m    at populate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4394:21)[39m
+[31m    at _populate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4354:5)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4326:5[39m
+[31m    at new Promise (<anonymous>)[39m
+[31m    at Function.populate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/model.js:4325:10)[39m
+[31m    at model.Query._find (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2320:20)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:11)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:65:20[39m
+2025-05-20 07:48:46:4846 [31merror[39m: [31mTypeError: device.remove is not a function[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:257:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 07:49:32:4932 [31merror[39m: [31mValidationError: Device validation failed: inputMeasurements.0.unit: Please specify the unit, inputMeasurements.0.description: Please add a description, inputMeasurements.0.name: Please add a measurement name[39m
+[31m    at Document.invalidate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3219:32)[39m
+[31m    at Subdocument.invalidate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/types/subdocument.js:229:12)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3012:17[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1368:9[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)[39m
+2025-05-20 08:48:38:4838 [31merror[39m: [31mError: Not authorized to access this route[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/middleware/auth.js:39:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 08:48:57:4857 [31merror[39m: [31mError: Not authorized to access this route[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/middleware/auth.js:39:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 08:49:02:492 [31merror[39m: [31mError: Not authorized to access this route[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/middleware/auth.js:39:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 08:49:17:4917 [31merror[39m: [31mError: Not authorized to access this route[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/middleware/auth.js:39:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 08:49:22:4922 [31merror[39m: [31mError: Not authorized to access this route[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/middleware/auth.js:39:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 08:50:10:5010 [31merror[39m: [31mMongoServerSelectionError: getaddrinfo ENOTFOUND nishfms-shard-00-00.ejsy3.mongodb.net[39m
+[31m    at Timeout._onTimeout (/Users/aryams/Desktop/iate/server/node_modules/mongodb/lib/sdam/topology.js:278:38)[39m
+[31m    at listOnTimeout (node:internal/timers:594:17)[39m
+[31m    at process.processTimers (node:internal/timers:529:7)[39m
+2025-05-20 08:50:21:5021 [31merror[39m: [31mError connecting to MongoDB: querySrv ECONNREFUSED _mongodb._tcp.nishfms.ejsy3.mongodb.net[39m
+2025-05-20 09:22:43:2243 [31merror[39m: [31mError: User is not associated with any institution[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:95:17[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/utils/asyncHandler.js:3:19[39m
+[31m    at Layer.handle [as handle_request] (/Users/aryams/Desktop/iate/server/node_modules/express/lib/router/layer.js:95:5)[39m
+[31m    at next (/Users/aryams/Desktop/iate/server/node_modules/express/lib/router/route.js:149:13)[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/middleware/auth.js:37:5[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 09:22:43:2243 [31merror[39m: [31mError: User is not associated with any institution[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:95:17[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/utils/asyncHandler.js:3:19[39m
+[31m    at Layer.handle [as handle_request] (/Users/aryams/Desktop/iate/server/node_modules/express/lib/router/layer.js:95:5)[39m
+[31m    at next (/Users/aryams/Desktop/iate/server/node_modules/express/lib/router/route.js:149:13)[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/middleware/auth.js:37:5[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 09:46:02:462 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:99:19[39m
+2025-05-20 09:46:02:462 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:99:19[39m
+2025-05-20 09:46:26:4626 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:99:19[39m
+2025-05-20 09:46:26:4626 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:99:19[39m
+2025-05-20 09:53:23:5323 [31merror[39m: [31mValidationError: Patient validation failed: medical.diagnosis: Please add diagnosis, age: Please add age, name: Please add a name, gender: `male` is not a valid enum value for path `gender`., institution: Path `institution` is required.[39m
+[31m    at Document.invalidate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3219:32)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3012:17[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1368:9[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)[39m
+2025-05-20 09:59:15:5915 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:99:19[39m
+2025-05-20 09:59:15:5915 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:99:19[39m
+2025-05-20 10:04:04:44 [31merror[39m: [31mValidationError: Patient validation failed: medical.diagnosis: Please add diagnosis, age: Please add age, name: Please add a name, gender: `male` is not a valid enum value for path `gender`., institution: Path `institution` is required.[39m
+[31m    at Document.invalidate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3219:32)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3012:17[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1368:9[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)[39m
+2025-05-20 10:32:11:3211 [31merror[39m: [31mError: User is not associated with any institution[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:95:17[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/utils/asyncHandler.js:3:19[39m
+[31m    at Layer.handle [as handle_request] (/Users/aryams/Desktop/iate/server/node_modules/express/lib/router/layer.js:95:5)[39m
+[31m    at next (/Users/aryams/Desktop/iate/server/node_modules/express/lib/router/route.js:149:13)[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/middleware/auth.js:37:5[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 10:32:11:3211 [31merror[39m: [31mError: User is not associated with any institution[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:95:17[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/utils/asyncHandler.js:3:19[39m
+[31m    at Layer.handle [as handle_request] (/Users/aryams/Desktop/iate/server/node_modules/express/lib/router/layer.js:95:5)[39m
+[31m    at next (/Users/aryams/Desktop/iate/server/node_modules/express/lib/router/route.js:149:13)[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/middleware/auth.js:37:5[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 10:34:54:3454 [31merror[39m: [31mValidationError: Patient validation failed: institution: Path `institution` is required.[39m
+[31m    at Document.invalidate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3219:32)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3012:17[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1368:9[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)[39m
+2025-05-20 10:47:11:4711 [31merror[39m: [31mValidationError: Patient validation failed: institution: Path `institution` is required.[39m
+[31m    at Document.invalidate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3219:32)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3012:17[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1368:9[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)[39m
+2025-05-20 10:48:18:4818 [31merror[39m: [31mValidationError: Patient validation failed: institution: Path `institution` is required.[39m
+[31m    at Document.invalidate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3219:32)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3012:17[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1368:9[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)[39m
+2025-05-20 10:49:51:4951 [31merror[39m: [31mValidationError: Patient validation failed: institution: Path `institution` is required.[39m
+[31m    at Document.invalidate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3219:32)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3012:17[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1368:9[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)[39m
+2025-05-20 10:50:34:5034 [31merror[39m: [31mValidationError: Patient validation failed: institution: Path `institution` is required.[39m
+[31m    at Document.invalidate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3219:32)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3012:17[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1368:9[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)[39m
+2025-05-20 10:51:34:5134 [31merror[39m: [31mValidationError: Patient validation failed: institution: Path `institution` is required.[39m
+[31m    at Document.invalidate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3219:32)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3012:17[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1368:9[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)[39m
+2025-05-20 11:04:14:414 [31merror[39m: [31mValidationError: Patient validation failed: institution: Path `institution` is required.[39m
+[31m    at Document.invalidate (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3219:32)[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/document.js:3012:17[39m
+[31m    at /Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1368:9[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)[39m
+2025-05-20 12:48:17:4817 [31merror[39m: [31mError: Device not found[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:145:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 12:49:22:4922 [31merror[39m: [31mError: Device not found[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:145:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 12:49:41:4941 [31merror[39m: [31mError: Device not found[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:145:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 12:50:28:5028 [31merror[39m: [31mError: Device not found[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:147:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 12:53:54:5354 [31merror[39m: [31mError: Device not found[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:147:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 12:54:49:5449 [31merror[39m: [31mError: Device not found[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:145:19[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 12:55:51:5551 [31merror[39m: [31mError: Patient not found[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:104:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 12:55:51:5551 [31merror[39m: [31mError: Patient not found[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:104:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 12:57:06:576 [31merror[39m: [31mError: Patient not found[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:104:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 12:57:07:577 [31merror[39m: [31mError: Patient not found[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:104:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 13:12:51:1251 [31merror[39m: [31mError: Patient not found[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:135:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 13:12:51:1251 [31merror[39m: [31mError: Patient not found[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:135:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 13:12:59:1259 [31merror[39m: [31mError: Patient not found[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:135:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 13:13:00:130 [31merror[39m: [31mError: Patient not found[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:135:17[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-20 13:31:41:3141 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:99:19[39m
+2025-05-20 13:31:41:3141 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:99:19[39m
+2025-05-22 12:59:47:5947 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:99:19[39m
+2025-05-22 12:59:47:5947 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:99:19[39m
+2025-05-22 13:00:01:01 [31merror[39m: [31mError: User is not associated with any institution[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:95:17[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/utils/asyncHandler.js:3:19[39m
+[31m    at Layer.handle [as handle_request] (/Users/aryams/Desktop/iate/server/node_modules/express/lib/router/layer.js:95:5)[39m
+[31m    at next (/Users/aryams/Desktop/iate/server/node_modules/express/lib/router/route.js:149:13)[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/middleware/auth.js:37:5[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-22 13:00:01:01 [31merror[39m: [31mError: User is not associated with any institution[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:95:17[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/utils/asyncHandler.js:3:19[39m
+[31m    at Layer.handle [as handle_request] (/Users/aryams/Desktop/iate/server/node_modules/express/lib/router/layer.js:95:5)[39m
+[31m    at next (/Users/aryams/Desktop/iate/server/node_modules/express/lib/router/route.js:149:13)[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/middleware/auth.js:37:5[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-05-23 09:38:30:3830 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:99:19[39m
+2025-05-23 09:38:30:3830 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:99:19[39m
+2025-05-23 12:12:28:1228 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "1" (type string) at path "_id" for model "Patient"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:123:19[39m
+2025-05-23 12:12:28:1228 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "1" (type string) at path "_id" for model "Patient"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/patient.controller.js:123:19[39m
+2025-05-23 12:13:48:1348 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "1" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:99:19[39m
+2025-05-23 12:13:48:1348 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "1" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:99:19[39m
+2025-06-03 14:19:02:192 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:99:19[39m
+2025-06-03 14:19:02:192 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:99:19[39m
+2025-06-03 14:19:12:1912 [31merror[39m: [31mError: User is not associated with any institution[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:95:17[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/utils/asyncHandler.js:3:19[39m
+[31m    at Layer.handle [as handle_request] (/Users/aryams/Desktop/iate/server/node_modules/express/lib/router/layer.js:95:5)[39m
+[31m    at next (/Users/aryams/Desktop/iate/server/node_modules/express/lib/router/route.js:149:13)[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/middleware/auth.js:37:5[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-06-03 14:19:12:1912 [31merror[39m: [31mError: User is not associated with any institution[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:95:17[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/utils/asyncHandler.js:3:19[39m
+[31m    at Layer.handle [as handle_request] (/Users/aryams/Desktop/iate/server/node_modules/express/lib/router/layer.js:95:5)[39m
+[31m    at next (/Users/aryams/Desktop/iate/server/node_modules/express/lib/router/route.js:149:13)[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/middleware/auth.js:37:5[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-06-15 21:50:59:5059 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:99:19[39m
+2025-06-15 21:50:59:5059 [31merror[39m: [31mCastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Device"[39m
+[31m    at ObjectId.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schema/objectid.js:250:11)[39m
+[31m    at SchemaType.applySetters (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1219:12)[39m
+[31m    at SchemaType.castForQuery (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/schematype.js:1633:15)[39m
+[31m    at cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/cast.js:389:32)[39m
+[31m    at Query.cast (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4927:12)[39m
+[31m    at Query._castConditions (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2237:10)[39m
+[31m    at model.Query._findOne (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:2533:8)[39m
+[31m    at model.Query.exec (/Users/aryams/Desktop/iate/server/node_modules/mongoose/lib/query.js:4447:28)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+[31m    at async /Users/aryams/Desktop/iate/server/src/controllers/device.controller.js:99:19[39m
+2025-06-15 21:51:05:515 [31merror[39m: [31mError: User is not associated with any institution[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:95:17[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/utils/asyncHandler.js:3:19[39m
+[31m    at Layer.handle [as handle_request] (/Users/aryams/Desktop/iate/server/node_modules/express/lib/router/layer.js:95:5)[39m
+[31m    at next (/Users/aryams/Desktop/iate/server/node_modules/express/lib/router/route.js:149:13)[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/middleware/auth.js:37:5[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-06-15 21:51:05:515 [31merror[39m: [31mError: User is not associated with any institution[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/controllers/institution.controller.js:95:17[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/utils/asyncHandler.js:3:19[39m
+[31m    at Layer.handle [as handle_request] (/Users/aryams/Desktop/iate/server/node_modules/express/lib/router/layer.js:95:5)[39m
+[31m    at next (/Users/aryams/Desktop/iate/server/node_modules/express/lib/router/route.js:149:13)[39m
+[31m    at /Users/aryams/Desktop/iate/server/src/middleware/auth.js:37:5[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+2025-06-17 08:35:42:3542 [31merror[39m: [31mError connecting to MongoDB: querySrv ECONNREFUSED _mongodb._tcp.nishfms.ejsy3.mongodb.net[39m
+2025-08-13 08:31:07:317 [31merror[39m: [31mError connecting to MongoDB: querySrv ECONNREFUSED _mongodb._tcp.nishfms.ejsy3.mongodb.net[39m
+2025-08-29 09:34:22:3422 [31merror[39m: [31mError connecting to MongoDB: querySrv ECONNREFUSED _mongodb._tcp.nishfms.ejsy3.mongodb.net[39m
+2025-11-19 00:33:10:3310 [31merror[39m: [31mUncaught Exception: write EPIPE[39m
+2025-11-19 10:05:59:559 [31merror[39m: [31mUncaught Exception: write EPIPE[39m
+2025-12-06 18:29:51:2951 [31merror[39m: [31mUncaught Exception: write EPIPE[39m

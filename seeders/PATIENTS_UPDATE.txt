@@ -1,0 +1,6 @@
+# To fix:
+1. Change all "gender: 'Male'" to "gender: 'male'"
+2. Change all "gender: 'Female'" to "gender: 'female'"
+3. Add contactInfo object with name and phone for each patient
+4. Move phone from root to contactInfo.phone
+5. Remove standalone phone, address, city, state, postalCode fields

@@ -1,0 +1,55 @@
+{
+  "name": "iate-server",
+  "version": "1.0.0",
+  "description": "Inclusive Assistive Technology Ecosystem API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "nodemon src/server.js",
+    "dev": "nodemon src/server.js",
+    "seed:admin": "node src/utils/seedAdmin.js",
+    "seed:institution": "node src/utils/seedInstitution.js",
+    "seed:clear": "node seeders/clearDatabase.js",
+    "seed:run": "node seeders/seedDatabase.js",
+    "seed:reset": "node seeders/clearDatabase.js && node seeders/seedDatabase.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "assistive",
+    "technology",
+    "inclusive",
+    "api"
+  ],
+  "author": "IATE Team",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "bcryptjs": "^2.4.3",
+    "canvas": "^3.2.0",
+    "colors": "^1.4.0",
+    "compression": "^1.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "express-fileupload": "^1.5.1",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^6.7.0",
+    "express-validator": "^7.2.1",
+    "helmet": "^6.1.5",
+    "hpp": "^0.2.3",
+    "jsonwebtoken": "^9.0.0",
+    "mathjs": "^14.4.0",
+    "mongoose": "^8.17.1",
+    "morgan": "^1.10.0",
+    "multer": "^2.0.1",
+    "nodemailer": "^6.9.1",
+    "setprototypeof": "^1.2.0",
+    "slugify": "^1.6.6",
+    "streamsearch": "^1.1.0",
+    "tiny-emitter": "^2.1.0",
+    "winston": "^3.8.2",
+    "xss-clean": "^0.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
